@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1775513641 source:/home/owtz/dev-area/faculdade/curso-de-c/aula001/IDE/IDE/main.c
+	<stdio.h>
+	<stdlib.h>
+	<stdbool.h>
+
